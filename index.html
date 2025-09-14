@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RoN Max (single-player)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="topbar">
+    <div id="game-title">RoN Max</div>
+    <div id="speed-controls">
+      <button data-speed="0" title="Pause">Pause</button>
+      <button data-speed="1" title="Normal">Normal</button>
+      <button data-speed="2" title="Fast">Fast</button>
+      <button data-speed="3" title="Ultra">Ultra</button>
+    </div>
+    <div id="save-controls">
+      <button id="btn-save" title="Save to browser">Save</button>
+      <button id="btn-load" title="Load from browser">Load</button>
+      <button id="btn-delete" title="Delete saved game">Delete</button>
+    </div>
+    <div id="status"></div>
+  </div>
+
+  <div id="main">
+    <div id="left-panel">
+      <div id="nation-panel" class="panel"></div>
+      <div id="economy-panel" class="panel"></div>
+      <div id="military-panel" class="panel"></div>
+      <div id="diplomacy-panel" class="panel"></div>
+    </div>
+
+    <canvas id="map"></canvas>
+
+    <div id="right-panel">
+      <div id="selected-panel" class="panel"></div>
+      <div id="tech-panel" class="panel"></div>
+      <div id="events-panel" class="panel"></div>
+      <div id="victory-panel" class="panel"></div>
+      <div id="log-panel" class="panel"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
